@@ -1,0 +1,10 @@
+{
+  "name": "FlowCODE - Voice Based Citizen Services Portal",
+  "description": "A smart voice query and multilingual citizen assistance platform for public schemes, rural services, certificate status, and grievance tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
